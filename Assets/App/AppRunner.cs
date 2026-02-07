@@ -87,8 +87,7 @@ namespace App
         
         public void CloseActivePopup()
         {
-            if (_popupStack.Count == 0)
-                return;
+            if (_popupStack.Count == 0) return;
 
             CloseActivePopupInternal().Forget(Debug.LogException);
         }

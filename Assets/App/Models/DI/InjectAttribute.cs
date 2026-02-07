@@ -2,7 +2,7 @@
 
 namespace App.Models.DI
 {
-    [AttributeUsage(AttributeTargets.Field | AttributeTargets.Property, Inherited = true, AllowMultiple = false)]
+    [AttributeUsage(AttributeTargets.Field , Inherited = true, AllowMultiple = false)]
     public class InjectAttribute : Attribute
     {
         

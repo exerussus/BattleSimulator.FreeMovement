@@ -31,8 +31,8 @@ namespace Game.Features.Entity
         private readonly FormViewPool _formViewPool = new();
 
         public event Action<int> OnUnitCreated;
-        public event Action<int> OnUnitCustomization;
         public event Action<int> OnUnitPostCreated;
+        public event Action<int> OnUnitCustomization;
         public event Action<int> OnUnitDestroy;
         public event Action<int> OnUnitDestroyImmediate;
 
@@ -88,8 +88,8 @@ namespace Game.Features.Entity
             if (playerFaction) PlayerMark.Add(entity);
             
             OnUnitCreated?.Invoke(entity);
-            OnUnitCustomization?.Invoke(entity);
             OnUnitPostCreated?.Invoke(entity);
+            OnUnitCustomization?.Invoke(entity);
             
             EventsAspect.OnUnitCreated.Register(new GameEvent.OnUnitCreated { UnitEntity = entity });
         }
