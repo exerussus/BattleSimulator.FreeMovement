@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 363ee542515744a5a2d3444863cddd1a, type: 3}
+  m_Name: ViewLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Libraries.ViewLibrary
+  viewInfos:
+  - {fileID: 11400000, guid: b2aadd26bd804a647a1e5545989b7d77, type: 2}
+  - {fileID: 11400000, guid: c5faa34300aaa4c459c088253272c8d5, type: 2}

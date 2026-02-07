@@ -1,0 +1,10 @@
+﻿using System;
+
+namespace App.Models.DI
+{
+    [AttributeUsage(AttributeTargets.Field | AttributeTargets.Property, Inherited = true, AllowMultiple = false)]
+    public class InjectAttribute : Attribute
+    {
+        
+    }
+}
